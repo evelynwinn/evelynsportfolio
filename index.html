@@ -309,7 +309,7 @@ footer b{color:var(--ink);font-weight:600}
  <div class="wrap">
   <p class="status"><i class="led on blink"></i>Open to Summer 2027 internships in embedded systems and hardware</p>
   <h1>Evelyn Nguyen</h1>
-  <p class="lede">I'm an electrical and computer engineering student at UT Austin. I lay out boards in KiCad, solder them by hand, and write the C that runs on the hardware. Next stop: computer architecture.</p>
+  <p class="lede">I'm an electrical and computer engineering student at UT Austin. Hook 'em! I love PCB design from schematic to functional hardware, and building tech solutions to solve real problems.</p>
   <div class="cta"><a class="btn" href="#projects">See my projects</a><a class="more" href="#console">Open the console</a></div>
   <figure class="board">
 <svg id="pcb" viewBox="0 0 640 440" role="group" aria-label="Illustrated circuit board. Every part can be probed.">
@@ -664,6 +664,8 @@ footer b{color:var(--ink);font-weight:600}
        <tr data-t="Tool"><td>T7</td><td>Power BI</td><td>Tool</td></tr>
        <tr data-t="Tool"><td>T8</td><td>SSMS</td><td>Tool</td></tr>
        <tr data-t="Tool"><td>T9</td><td>SAP</td><td>Tool</td></tr>
+       <tr data-t="Tool"><td>T10</td><td>Microsoft Excel</td><td>Tool</td></tr>
+       <tr data-t="Tool"><td>T11</td><td>Microsoft Access</td><td>Tool</td></tr>
       </tbody>
      </table>
     </div>
@@ -948,10 +950,10 @@ function go(k){const id=SECT[k];if(!id){line('goto: try projects, amp, sonar, wo
 function parseByte(a){let v=NaN;if(/^0x[0-9a-f]{1,2}$/.test(a))v=parseInt(a.slice(2),16);else if(/^0b[01]{1,8}$/.test(a))v=parseInt(a.slice(2),2);else if(/^\d{1,3}$/.test(a))v=+a;return v>=0&&v<=255?v:NaN}
 const CMD={
  help(){say(['Commands','  whoami          who is this board?','  projects        things I’ve built','  work            where I’ve worked','  skills          languages, hardware and tools','  education       schools and coursework','  contact         how to reach me','  hobbies         what I do off the clock','  goto <place>    projects, work, bits, skills, about, contact','  gain <6-20>     turn the amplifier knob','  ping <cm>       move the sonar target and ping it','  byte <value>    set the bit lab: 200, 0xC8 or 0b1010','  secrets         easter eggs found so far','  clear           wipe the screen']);line('A few commands aren’t on this list. Try hint.','d')},
- whoami(){say(['Evelyn Nguyen','Electrical and computer engineering, UT Austin, 2026 – 2030','Builds PCBs and embedded C projects. Headed for computer architecture.']);line('Status: open to Summer 2027 internships in embedded systems and hardware.','g')},
+ whoami(){say(['Evelyn Nguyen','Electrical and computer engineering, UT Austin, 2026 – 2030','ECE @ UT Austin | Prev Digital Transformation @ Bell','Loves PCB design from schematic to functional hardware.']);line('Status: open to Summer 2027 internships in embedded systems and hardware.','g')},
  projects(){say(['amp    Variable-gain amplifier PCB (Oct 2026): KiCad, TLV2372 op amp, hand-soldered','sonar  Motion and distance sensing on a Raspberry Pi (Nov 2025): C, GPIO, PIR, ultrasonic']);line('Try: goto amp, gain 14 or ping 150','d')},
  work(){say(['Bell Textron · Data Engineer Intern · Jun – Aug 2026','  SQL report and Power BI dashboard used by 3 teams; 100 parts flagged for reallocation across 4 plants','Bell Textron · STEP Intern, Digital Transformation · Aug 2025 – May 2026','  Automated data extraction with SQL: 6 hours down to seconds','Martin Girls Who Code · Founder and President · Jul 2025 – May 2026','  Grew the chapter to 20+ members; Technovation, Digital Divas, hackathons'])},
- skills(){say(['languages  C, Python, Java, SQL, Bash','hardware   PCB design, SMD and through-hole soldering, Raspberry Pi, GPIO, breadboarding, PIR and ultrasonic sensors','tools      KiCad, Linux, Git/GitHub, VS Code, Fusion 360, Claude Code, Power BI, SSMS, SAP'])},
+ skills(){say(['languages  C, Python, Java, SQL, Bash','hardware   PCB design, SMD and through-hole soldering, Raspberry Pi, GPIO, breadboarding, PIR and ultrasonic sensors','tools      KiCad, Linux, Git/GitHub, VS Code, Fusion 360, Claude Code, Power BI, SSMS, SAP, Excel, Access'])},
  education(){say(['UT Austin · BS Electrical and Computer Engineering · 2026 – 2030','UT Arlington · Advanced Education · GPA 3.8 · 2024 – 2026'])},
  honors(){say(['CyberPatriot Platinum','CyberPatriot Silver, 1st place','FBLA State, 5th in Management Information Systems'])},
  contact(){say(['email     en7823@eid.utexas.edu','github    github.com/evelynwinn','linkedin  linkedin.com/in/evengu'],'g')},
